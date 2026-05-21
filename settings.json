@@ -1,0 +1,47 @@
+{
+  "camera": {
+    "index": 1,
+    "width": 1280,
+    "height": 720,
+    "fps": 60,
+    "mirror": true
+  },
+  "tracking": {
+    "max_num_hands": 1,
+    "model_complexity": 0,
+    "min_detection_confidence": 0.68,
+    "min_tracking_confidence": 0.62,
+    "frame_reduction": 90,
+    "auto_recalibration": true,
+    "recalibration_interval_seconds": 3.0
+  },
+  "cursor": {
+    "sensitivity": 1.15,
+    "smoothing": 0.24,
+    "prediction": 0.28,
+    "dead_zone_px": 1.8,
+    "acceleration": 0.18,
+    "max_step_px": 170.0,
+    "multi_monitor": true
+  },
+  "gesture": {
+    "pinch_threshold": 0.045,
+    "right_click_threshold": 0.052,
+    "double_click_threshold": 0.041,
+    "fist_threshold": 0.23,
+    "open_palm_threshold": 0.55,
+    "scroll_activation_threshold": 0.085,
+    "scroll_speed": 5.0,
+    "cooldown_seconds": 0.34,
+    "drag_hold_seconds": 0.18,
+    "confidence_frames": 3
+  },
+  "ui": {
+    "show_landmarks": true,
+    "show_cursor_trail": true,
+    "trail_length": 18,
+    "hud_opacity": 0.38,
+    "neon_color": [255, 230, 40],
+    "accent_color": [255, 150, 0]
+  }
+}
